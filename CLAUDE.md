@@ -79,8 +79,8 @@ cmake --install build --prefix <prefix>    # only with SDR++ closed
 
 - The build uses cropinghigh's out-of-tree approach: SDR++ core source as headers
   (`src/`, `src/imgui/`), linking the installed `/usr/lib/libsdrpp_core.so`, with `-std=c++17`.
-  `SDRPP_COMMIT` = 8c9f5ee8fe405775bfcd62c8c8f8c0fc928a64af, which is nightly package
-  `1.2.1-1517` (reports v1.3.0). `1517` is the "Build Binaries" workflow run number. No ABI
+  `SDRPP_COMMIT` = bad387c032d7299b6927a0c462cf98eaedaba835, which is nightly package
+  `1.3.2-1538`. `1538` is the "Build Binaries" workflow run number. No ABI
   stability: rebuild after every SDR++ upgrade.
 - SDR++'s README warns that *distribution* `sdrpp` packages don't work with out-of-tree
   modules. The official nightly `.deb` does.

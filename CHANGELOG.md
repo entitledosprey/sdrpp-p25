@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Build against SDR++ nightly `1.3.2-1538` (commit `bad387c`). Builds, loads and passes the
+  retune tests; not yet re-verified on live traffic.
 - `examples/central_texas_p25_playlist.xml`: a real-world SDRTrunk playlist (two Central Texas P25
   Phase II systems, 6 sites, 342 talkgroups) for trying the importer.
 - Documentation: how the solution works, a complete install guide, troubleshooting, and

@@ -106,7 +106,7 @@ cmake --build build -j"$(nproc)"
 ```
 
 To find the commit for a different SDR++ build: the nightly package version is
-`1.2.1-<run>`, where `<run>` is the run number of SDR++'s "Build Binaries" GitHub workflow.
+`<version>-<run>` (for example `1.3.2-1538`), where `<run>` is the run number of SDR++'s "Build Binaries" GitHub workflow.
 That run names the commit. Put it in `SDRPP_COMMIT` and run `scripts/fetch_sdrpp.sh` again.
 
 ### 4. Install and register (SDR++ closed)
